@@ -1,7 +1,7 @@
 package com.andavin.images.command;
 
-import com.andavin.images.image.CustomImage;
 import com.andavin.images.Images;
+import com.andavin.images.image.CustomImage;
 import org.bukkit.Location;
 import org.bukkit.entity.Player;
 

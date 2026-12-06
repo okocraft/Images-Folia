@@ -23,11 +23,11 @@
  */
 package com.andavin.images.command;
 
+import com.andavin.images.Images;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.event.HoverEvent;
 import net.kyori.adventure.text.format.NamedTextColor;
 import net.kyori.adventure.text.format.TextDecoration;
-import com.andavin.images.Images;
 import org.bukkit.entity.Player;
 
 import java.io.File;
