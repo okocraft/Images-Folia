@@ -1,5 +1,6 @@
 package com.andavin.images.command;
 
+import com.andavin.images.Images;
 import com.andavin.images.data.DataManager;
 import com.andavin.images.data.FileDataManager;
 import com.andavin.images.data.MySQLDataManager;
@@ -8,7 +9,6 @@ import com.andavin.images.image.CustomImage;
 import com.andavin.images.util.Logger;
 import com.andavin.images.util.Scheduler;
 import com.andavin.images.util.TimeoutMetadata;
-import com.andavin.images.Images;
 import org.bukkit.Bukkit;
 import org.bukkit.command.CommandSender;
 import org.bukkit.configuration.file.FileConfiguration;
